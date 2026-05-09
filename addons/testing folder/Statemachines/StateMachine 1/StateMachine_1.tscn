@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://5p0y8xo04x18"]
+
+[ext_resource type="Script" uid="uid://dw8dqilydyag5" path="res://addons/StateMachonk_Folder/nodes/sm_building_node.gd" id="1_kdlkc"]
+
+[node name="StateMachine1" type="Node" unique_id=486513314 node_paths=PackedStringArray("to_transitions")]
+script = ExtResource("1_kdlkc")
+state_name = "SM1_base"
+is_state_machine = true
+to_transitions = [NodePath("state_1")]
+is_start_state = null
+metadata/_custom_type_script = "uid://dw8dqilydyag5"
+
+[node name="state_1" type="Node" parent="." unique_id=562709008 node_paths=PackedStringArray("to_transitions")]
+script = ExtResource("1_kdlkc")
+state_name = "state_1"
+to_transitions = [NodePath("../state_2")]
+is_start_state = true
+metadata/_custom_type_script = "uid://dw8dqilydyag5"
+
+[node name="state_2" type="Node" parent="." unique_id=675414271 node_paths=PackedStringArray("to_transitions")]
+script = ExtResource("1_kdlkc")
+state_name = "state_2"
+to_transitions = [NodePath("../stateMachine 2")]
+is_start_state = null
+metadata/_custom_type_script = "uid://dw8dqilydyag5"
+
+[node name="stateMachine 2" type="Node" parent="." unique_id=643890027]
+script = ExtResource("1_kdlkc")
+state_name = "SM1_base_second_state"
+is_state_machine = true
+is_start_state = null
+metadata/_custom_type_script = "uid://dw8dqilydyag5"
+
+[node name="state_3" type="Node" parent="stateMachine 2" unique_id=2105187024 node_paths=PackedStringArray("to_transitions")]
+script = ExtResource("1_kdlkc")
+state_name = "state_3"
+to_transitions = [NodePath("../state_4")]
+is_start_state = true
+metadata/_custom_type_script = "uid://dw8dqilydyag5"
+
+[node name="state_4" type="Node" parent="stateMachine 2" unique_id=1057304044]
+script = ExtResource("1_kdlkc")
+state_name = "state_4"
+is_start_state = null
+metadata/_custom_type_script = "uid://dw8dqilydyag5"

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dfwmsxuvtc54"]
+
+[ext_resource type="Script" uid="uid://dw8dqilydyag5" path="res://addons/StateMachonk_Folder/nodes/sm_building_node.gd" id="1_racqd"]
+
+[node name="Base" type="Node" unique_id=415164504]
+script = ExtResource("1_racqd")
+state_name = "SM2_Base"
+is_state_machine = true
+is_start_state = null
+metadata/_custom_type_script = "uid://dw8dqilydyag5"
+
+[node name="state_1" type="Node" parent="." unique_id=250709352 node_paths=PackedStringArray("to_transitions")]
+script = ExtResource("1_racqd")
+state_name = "State_1"
+to_transitions = [NodePath("../StateMahine 2")]
+is_start_state = true
+metadata/_custom_type_script = "uid://dw8dqilydyag5"
+
+[node name="StateMahine 2" type="Node" parent="." unique_id=1022481966]
+script = ExtResource("1_racqd")
+state_name = "SM2_Base_second_state"
+is_state_machine = true
+is_start_state = null
+metadata/_custom_type_script = "uid://dw8dqilydyag5"
+
+[node name="state_2" type="Node" parent="StateMahine 2" unique_id=756276612 node_paths=PackedStringArray("to_transitions")]
+script = ExtResource("1_racqd")
+state_name = "state_2"
+to_transitions = [NodePath("../state_3")]
+is_start_state = true
+metadata/_custom_type_script = "uid://dw8dqilydyag5"
+
+[node name="state_3" type="Node" parent="StateMahine 2" unique_id=1829205338]
+script = ExtResource("1_racqd")
+state_name = "state_3"
+is_start_state = null
+metadata/_custom_type_script = "uid://dw8dqilydyag5"

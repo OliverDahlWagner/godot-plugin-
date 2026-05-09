@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dx7m12577kw8c"]
+
+[ext_resource type="Script" uid="uid://bfjm2ft87h7hc" path="res://addons/StateMachonk_Folder/graph_script.gd" id="1_wsv5m"]
+
+[node name="GraphEdit" type="GraphEdit" unique_id=1992351625]
+size_flags_vertical = 3
+show_grid = false
+snapping_enabled = false
+script = ExtResource("1_wsv5m")
+
+[connection signal="connection_request" from="." to="." method="_on_connection_request"]

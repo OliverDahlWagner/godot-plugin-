@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dt4ygum0pilo5"]
+
+[ext_resource type="Script" uid="uid://dw8dqilydyag5" path="res://addons/StateMachonk_Folder/nodes/sm_building_node.gd" id="1_ulkmp"]
+
+[node name="SmBuildingNode" type="Node" unique_id=790187677]
+script = ExtResource("1_ulkmp")

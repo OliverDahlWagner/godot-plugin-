@@ -1,0 +1,194 @@
+[gd_scene format=3 uid="uid://dauox0vut2nyl"]
+
+[ext_resource type="Script" uid="uid://bpo242dc56dba" path="res://addons/StateMachonk_Folder/MACHONK_MANAGER.gd" id="1_ut11w"]
+[ext_resource type="Script" uid="uid://fdi72rfp43j5" path="res://addons/StateMachonk_Folder/file_dialog.gd" id="2_sfeoc"]
+[ext_resource type="PackedScene" uid="uid://dgfty1e836fby" path="res://addons/StateMachonk_Folder/nodes/Select_Folder_Scene.tscn" id="2_xq2ll"]
+
+[node name="Control" type="Control" unique_id=1478943908 node_paths=PackedStringArray("current_graph_editor")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_ut11w")
+current_graph_editor = NodePath("Sections/GraphEditor/GraphEdit")
+
+[node name="Sections" type="HBoxContainer" parent="." unique_id=1625154440]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+
+[node name="Statemachines" type="VBoxContainer" parent="Sections" unique_id=2061303804]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="Sections/Statemachines" unique_id=1760503580]
+custom_minimum_size = Vector2(0, 36.725)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Sections/Statemachines/Panel" unique_id=1849039205]
+layout_mode = 0
+offset_top = 4.0
+offset_right = 186.0
+offset_bottom = 27.0
+text = "State Machines"
+horizontal_alignment = 1
+
+[node name="Current state machine list" type="Panel" parent="Sections/Statemachines" unique_id=555032392]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SMContainer" type="VBoxContainer" parent="Sections/Statemachines/Current state machine list" unique_id=1274174155]
+clip_contents = true
+layout_mode = 0
+offset_right = 186.0
+offset_bottom = 615.0
+
+[node name="Statemachine folder" type="Panel" parent="Sections/Statemachines" unique_id=2079414385]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SelectFolderScene" parent="Sections/Statemachines/Statemachine folder" unique_id=1921511631 instance=ExtResource("2_xq2ll")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 200.0
+offset_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="SM_Folder" type="VBoxContainer" parent="Sections/Statemachines/Statemachine folder" unique_id=1268708754]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 200.0
+offset_bottom = 224.0
+
+[node name="State Folder" type="Panel" parent="Sections/Statemachines" unique_id=1396321136]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Sections/Statemachines/State Folder" unique_id=800335804]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 224.0
+
+[node name="GraphEditor" type="VBoxContainer" parent="Sections" unique_id=1850271972]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Transitions" type="VBoxContainer" parent="Sections" unique_id=158352072]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="Backgorund" type="Panel" parent="Sections/Transitions" unique_id=1522106000]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CreateTransitionButton" type="Button" parent="Sections/Transitions/Backgorund" unique_id=2092424296]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -77.0
+offset_top = -99.0
+offset_right = 65.0
+offset_bottom = -59.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Create Transition"
+
+[node name="buttons" type="HBoxContainer" parent="." unique_id=174505146]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -396.0
+offset_top = -58.0
+offset_right = -118.0
+offset_bottom = -27.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="CreateStateMachineButton" type="Button" parent="buttons" unique_id=508669070]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Create StateMachine"
+
+[node name="CreateStateButton" type="Button" parent="buttons" unique_id=1614586503]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Create State"
+
+[node name="button inputs" type="HBoxContainer" parent="." unique_id=246957640]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -360.0
+offset_top = -97.0
+offset_right = -88.95996
+offset_bottom = -66.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="StateMachineInput" type="LineEdit" parent="button inputs" unique_id=73858586]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="StateInput" type="LineEdit" parent="button inputs" unique_id=1695763543]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Generate" type="Button" parent="." unique_id=1762843957]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 1129.0
+offset_top = -49.0
+offset_right = 1218.0
+offset_bottom = -18.0
+grow_vertical = 0
+theme_override_colors/icon_disabled_color = Color(1, 1, 0.11372549, 0.4)
+text = "GENERATE"
+
+[node name="Select Folder" type="Button" parent="." unique_id=2041494670]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.674
+anchor_bottom = 0.674
+offset_left = 50.0
+offset_top = -31.28003
+offset_right = 139.0
+offset_bottom = -0.2800293
+grow_vertical = 0
+theme_override_colors/icon_disabled_color = Color(1, 1, 0.11372549, 0.4)
+text = "Select Folder"
+
+[node name="FileDialog" type="FileDialog" parent="." unique_id=1652112157]
+oversampling_override = 1.0
+title = "Open a Directory"
+position = Vector2i(0, 36)
+file_mode = 2
+script = ExtResource("2_sfeoc")
+
+[connection signal="pressed" from="Sections/Statemachines/Current state machine list/SMContainer/RowItem" to="Sections/Statemachines/Current state machine list/SMContainer/RowItem" method="_on_pressed"]
+[connection signal="pressed" from="buttons/CreateStateMachineButton" to="." method="_on_create_state_machine_button_pressed"]
+[connection signal="pressed" from="buttons/CreateStateButton" to="." method="_on_create_state_button_pressed"]
+[connection signal="pressed" from="Select Folder" to="." method="_on_select_folder_pressed"]
+[connection signal="dir_selected" from="FileDialog" to="." method="_on_file_dialog_dir_selected"]

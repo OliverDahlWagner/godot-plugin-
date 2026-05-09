@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dg1n4c05unlye"]
+
+[ext_resource type="Script" uid="uid://b5ow71d4ymvpa" path="res://addons/StateMachonk_Folder/sm_graph_node.gd" id="1_keesu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_keesu"]
+bg_color = Color(0.057, 0.367, 0.542, 1)
+
+[node name="StateMachineNode" type="GraphNode" unique_id=2088396071]
+offset_left = 56.0
+offset_top = 205.0
+offset_right = 194.0
+offset_bottom = 316.0
+mouse_filter = 1
+theme_override_styles/titlebar = SubResource("StyleBoxFlat_keesu")
+position_offset = Vector2(56, -153)
+title = "BASE"
+slot/0/left_enabled = true
+slot/0/left_type = 0
+slot/0/left_color = Color(1, 1, 1, 1)
+slot/0/left_icon = null
+slot/0/right_enabled = true
+slot/0/right_type = 0
+slot/0/right_color = Color(1, 1, 1, 1)
+slot/0/right_icon = null
+slot/0/draw_stylebox = true
+script = ExtResource("1_keesu")
+
+[node name="Label" type="Label" parent="." unique_id=811718575]
+layout_mode = 2
+text = "States"

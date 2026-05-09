@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dnlpyyj25buvr"]
+
+[ext_resource type="Script" uid="uid://bsl8cxe1xqx5b" path="res://addons/StateMachonk_Folder/row_item.gd" id="1_0ugto"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0ugto"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.072924964, 0.066515274, 0.07292507, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[node name="RowItem" type="Button" unique_id=1647738382 node_paths=PackedStringArray("row_item_label")]
+custom_minimum_size = Vector2(0, 24.325)
+theme_override_styles/normal = SubResource("StyleBoxFlat_0ugto")
+script = ExtResource("1_0ugto")
+row_item_label = NodePath("RowItemLabel")
+
+[node name="RowItemLabel" type="Label" parent="." unique_id=2116383887]
+layout_mode = 0
+offset_right = 39.0
+offset_bottom = 23.0
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

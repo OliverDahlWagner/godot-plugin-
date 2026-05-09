@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dnlpyyj25buvr"]
+
+[ext_resource type="Script" uid="uid://bsl8cxe1xqx5b" path="res://addons/StateMachonk_Folder/row_item.gd" id="1_0ugto"]
+
+[node name="RowItem" type="Button" unique_id=1647738382]
+custom_minimum_size = Vector2(0, 24.325)
+script = ExtResource("1_0ugto")
+
+[node name="RowItemLabel" type="Label" parent="." unique_id=2116383887]
+layout_mode = 0
+offset_right = 39.0
+offset_bottom = 23.0
+text = "BASE"
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

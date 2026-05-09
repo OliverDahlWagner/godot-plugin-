@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://doau8b46wi5qw"]
+
+[ext_resource type="Script" uid="uid://dxhjpo7poix4u" path="res://addons/StateMachonk_Folder/scripts/transition__node_script.gd" id="1_ilji7"]
+
+[node name="TransitionNode" type="Control" unique_id=1234544917 node_paths=PackedStringArray("from_label", "to_label")]
+layout_mode = 3
+anchors_preset = 0
+size_flags_vertical = 3
+script = ExtResource("1_ilji7")
+from_label = NodePath("VBoxContainer/from_label")
+to_label = NodePath("VBoxContainer/to_label")
+
+[node name="VBoxContainer" type="HBoxContainer" parent="." unique_id=1779793868]
+layout_mode = 0
+offset_right = 172.0
+offset_bottom = 77.0
+
+[node name="from_label" type="Label" parent="VBoxContainer" unique_id=614929868]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "asdasdads"
+horizontal_alignment = 1
+
+[node name="seperator" type="Label" parent="VBoxContainer" unique_id=229996583]
+layout_mode = 2
+text = "==>>"
+
+[node name="to_label" type="Label" parent="VBoxContainer" unique_id=374482832]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "adadadad"
+horizontal_alignment = 1
